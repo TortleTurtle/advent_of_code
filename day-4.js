@@ -87,4 +87,9 @@ for await (const barcode of file.readLines()) {
     
 }
 
-console.log(totalInstructions);
+console.log('day 1', totalInstructions);
+
+const input = await fs.readFile('./day-4_input.txt');
+const barcode = input.toString().replaceAll('\n', '');
+
+console.log('day 2', findShortestPattern(barcode));
